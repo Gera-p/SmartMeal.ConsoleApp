@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMeal.ConsoleApp", "SmartMeal.ConsoleApp\SmartMeal.ConsoleApp.csproj", "{C6D2BE9B-22AB-49EC-ABB6-976405FEAB8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMeal.Contracts", "SmartMeal.Contracts\SmartMeal.Contracts.csproj", "{92753F9E-587D-4366-AC14-6FB0E469DFF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMeal.Client.Http", "SmartMeal.Client.Http\SmartMeal.Client.Http.csproj", "{0E863833-35C0-4DC1-8254-E9DF404D33BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMeal.Client.Grpc", "SmartMeal.Client.Grpc\SmartMeal.Client.Grpc.csproj", "{EE7C6289-1D53-4BFC-9150-9EDE149CAE49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMeal.Tests", "SmartMeal.Tests\SmartMeal.Tests.csproj", "{4AFD4D23-2F94-486B-A1CB-609D3F2629F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6D2BE9B-22AB-49EC-ABB6-976405FEAB8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6D2BE9B-22AB-49EC-ABB6-976405FEAB8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6D2BE9B-22AB-49EC-ABB6-976405FEAB8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6D2BE9B-22AB-49EC-ABB6-976405FEAB8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92753F9E-587D-4366-AC14-6FB0E469DFF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92753F9E-587D-4366-AC14-6FB0E469DFF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92753F9E-587D-4366-AC14-6FB0E469DFF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92753F9E-587D-4366-AC14-6FB0E469DFF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E863833-35C0-4DC1-8254-E9DF404D33BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E863833-35C0-4DC1-8254-E9DF404D33BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E863833-35C0-4DC1-8254-E9DF404D33BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E863833-35C0-4DC1-8254-E9DF404D33BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE7C6289-1D53-4BFC-9150-9EDE149CAE49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE7C6289-1D53-4BFC-9150-9EDE149CAE49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE7C6289-1D53-4BFC-9150-9EDE149CAE49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE7C6289-1D53-4BFC-9150-9EDE149CAE49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AFD4D23-2F94-486B-A1CB-609D3F2629F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AFD4D23-2F94-486B-A1CB-609D3F2629F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AFD4D23-2F94-486B-A1CB-609D3F2629F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AFD4D23-2F94-486B-A1CB-609D3F2629F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
